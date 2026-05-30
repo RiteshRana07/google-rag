@@ -1,0 +1,9 @@
+Artificial Intelligence (AI) is a branch of computer science.
+
+Machine Learning is a subset of AI that allows systems to learn from data.
+
+Deep Learning uses neural networks with multiple layers.
+
+Natural Language Processing helps computers understand human language.
+
+RAG stands for Retrieval-Augmented Generation.
